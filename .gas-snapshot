@@ -1,0 +1,3 @@
+HelloArchitectTest:testGreetingChangedEvent() (gas: 19427)
+HelloArchitectTest:testInitialGreeting() (gas: 12965)
+HelloArchitectTest:testSetGreeting() (gas: 20339)
