@@ -75,3 +75,5 @@ Arc is Circle's Layer-1 blockchain network that uses USDC as its native gas toke
 - Built specifically for stablecoin finance
 
 Learn more at [arc.network](https://www.arc.network/)
+
+hello!
