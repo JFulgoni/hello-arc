@@ -8,6 +8,14 @@ Run the following to load environment variables into shell.
 $ source .env
 ```
 
+### Faucet
+
+https://faucet.circle.com/
+
+### Gas Tracker
+
+https://testnet.arcscan.app/gas-tracker
+
 ### Deploy
 ```shell
 $ forge create src/HelloArchitect.sol:HelloArchitect \
@@ -15,6 +23,29 @@ $ forge create src/HelloArchitect.sol:HelloArchitect \
   --private-key $PRIVATE_KEY \
   --broadcast
 ```
+
+## React DApp Frontend
+
+A React application has been created in the `frontend/` directory to interact with the HelloArchitect smart contract.
+
+### Quick Start
+
+```shell
+cd frontend
+npm install
+npm run dev
+```
+
+The app will be available at `http://localhost:5173`
+
+### Features
+
+- Connect MetaMask wallet with automatic Arc Testnet network configuration
+- Read current greeting from the smart contract
+- Update greeting on the blockchain
+- View transactions on ArcScan explorer
+
+See [frontend/README.md](frontend/README.md) for detailed documentation.
 
 ## Foundry
 
